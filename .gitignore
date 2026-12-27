@@ -1,0 +1,27 @@
+# Whitelist: only the project's own folders are tracked. The run folder, game dumps, SDKs,
+# build output and logs stay local.
+/*
+!/.gitignore
+!/LICENSE
+!/NOTICE.md
+!/README.md
+!/engines/
+!/patcher/
+!/patches/
+!/tools/
+!/scripts/
+!/docs/
+!/adapter/
+!/runner/
+!/bridge/
+!/assets/
+!/myextension.toml
+# Build output of the port's own code (anchored: engine sources have folders named target, cache, build)
+/patcher/target/
+/bridge/target/
+/tools/hidtap/target/
+/adapter/target/
+/runner/target/
+/tools/**/__pycache__/
+/tools/PPSA21567-*.json
+__pycache__/
